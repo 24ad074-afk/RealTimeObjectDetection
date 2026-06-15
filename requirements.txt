@@ -1,0 +1,6 @@
+# requirements.txt
+# Install everything with:  pip install -r requirements.txt
+
+ultralytics>=8.0.0        # YOLOv8 model + ByteTrack (built-in)
+opencv-python>=4.8.0      # Video capture, drawing, display
+numpy>=1.24.0             # Array operations used by tracker
